@@ -1,5 +1,5 @@
 # quick ARC cache introduction:
-An Adaptive Replacement Cache (ARC) is a self-tuning, high-performance page replacement algorithm developed at IBM Almaden Research Center. It improves upon traditional caching policies like Least Recently Used (LRU) by dynamically balancing between recency (how recently a page was accessed) and frequency (how often it is accessed) without requiring manual tuning or a priori knowledge of the workload.
+An Adaptive Replacement Cache (ARC) is a self-tuning, high-performance page replacement algorithm developed at IBM Almaden Research Center. It improves upon traditional caching policies like Least Recently Used (LRU) by dynamically balancing between recency (how recently a page was accessed) and frequency (how often it is accessed) without requiring manual tuning or a prior knowledge of the current workload.
 
 It consists of 4 LRU's, 2 of them serving the purpose as the main components of the caching algorithm itself, and the other 2 being *ghost* LRU's, an ARC also consist of an paramater (lets call it *p*) to which influences the decision to which of the 2 primary LRU's should it evict from, lets consider the *ghost* LRU's *B1* and *B2* for this explanation, and *T1* and *T2* for the 2 primary LRU's.
 
